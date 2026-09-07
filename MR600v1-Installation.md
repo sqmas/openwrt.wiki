@@ -1,5 +1,5 @@
-> [!NOTE]  
-> To my current knowledge it is not possible to install OpenWRT without opening the case, which is only possible by permanently damaging it
+> [!IMPORTANT]  
+> To my current knowledge it is not possible to install OpenWRT without opening the case, which seems to require permanently damaging it
 
 Requirements:
 - TFTP Server, tftp-hpa was tested
