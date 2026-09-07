@@ -1,3 +1,6 @@
+> [!NOTE]  
+> To my current knowledge it is not possible to install OpenWRT without opening the case, which is only possible by permanently damaging it
+
 Requirements:
 - TFTP Server, tftp-hpa was tested
 - UART Serial Console access, Baudrate 115200 8N1 (check [[MR600v1 Opening the Case]] for the pin locations)
