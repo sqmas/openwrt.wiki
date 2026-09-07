@@ -1,1 +1,1 @@
-[Archer MR600v1]
+[[Archer MR600v1]]
