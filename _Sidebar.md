@@ -1,1 +1,2 @@
 - [[Archer MR600v1]]
+  - [Installation](MR600v1 Installation)
