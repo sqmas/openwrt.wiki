@@ -1,3 +1,4 @@
 - [[Archer MR600v1]]
   - [Opening the case](MR600v1-Opening-the-case)
   - [Installation](MR600v1-Installation)
+  - [Non-destructive installation notes](MR600v1-Non-destructive-install-notes)
