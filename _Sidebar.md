@@ -1,2 +1,3 @@
 - [[Archer MR600v1]]
+  - [Opening the case](MR600v1-Opening-the-case)
   - [Installation](MR600v1-Installation)
