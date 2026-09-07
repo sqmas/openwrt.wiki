@@ -1,4 +1,4 @@
-> [!NOTE]  
+> [!IMPORTANT]  
 > To my current knowledge it is not possible to open the case without permanent damage because of the silver plastic part at the front of the unit
 
 
