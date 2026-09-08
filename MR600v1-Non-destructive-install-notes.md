@@ -3,6 +3,10 @@
 >
 > DO NOT RUN THE COMMANDS BELOW UNLESS YOU KNOW WHAT YOU ARE DOING
 
+For reverse engineering you can download the official firmware from TP-Link and extract the rootfs using binwalk.
+
+The firmware update upload function in the web interface checks the files signature against a hardcoded RSA key, so it's not possible to upload something else.
+
 If a way to gain remote shell access is found, installing the image would be possible directly.
 
 The script at https://github.com/sta-c0000/tpconf_bin_xml is able to decrypt and encrypt the settings export from the device, but from my brief testing I was not able to start a telnet server using it.
