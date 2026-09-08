@@ -3,7 +3,7 @@
 
 Requirements:
 - TFTP Server, tftp-hpa was tested
-- UART Serial Console access, Baudrate 115200 8N1 (check [[MR600v1 Opening the Case]] for the pin locations)
+- UART Serial Console access, Baudrate 115200 8N1 (check [here](MR600v1-Opening-the-Case) for the pin locations)
 
 ## Backup the stock firmware
 
