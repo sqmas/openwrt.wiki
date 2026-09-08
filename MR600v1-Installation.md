@@ -52,6 +52,8 @@ Wait for the messages to quiet down, press Enter to get a shell
 
 Transfer the image over and flash it
 
+To configure the LTE modem in LuCI, install the `luci-proto-qmi` package
+
 ## Revert to stock
 
 Boot into initramfs
